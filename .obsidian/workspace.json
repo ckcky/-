@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "fbd12235ef575a6b",
+    "type": "split",
+    "children": [
+      {
+        "id": "b4df83cce1a5305a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24918a98c384f04b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "论文1：微服务架构在电商平台中的应用.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "论文1：微服务架构在电商平台中的应用"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dd1e87b44d3303b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "503a0e7193b80239",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7f4b22636ddcdb2a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c0d2c22a160da469",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "cf4dea48fec5e9ed",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "dca9358bcdf15a77",
+    "type": "split",
+    "children": [
+      {
+        "id": "672dbe33c83bde37",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c25e0ace50c8abab",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "论文1：微服务架构在电商平台中的应用.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "论文1：微服务架构在电商平台中的应用 的反向链接列表"
+            }
+          },
+          {
+            "id": "c45c439f37b95de4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "论文1：微服务架构在电商平台中的应用.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "论文1：微服务架构在电商平台中的应用 的出链列表"
+            }
+          },
+          {
+            "id": "cf009a54d019d647",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "335fb8353c06f61e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "7c739ea0e02d0d4e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "论文1：微服务架构在电商平台中的应用.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "论文1：微服务架构在电商平台中的应用 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "24918a98c384f04b",
+  "lastOpenFiles": [
+    "论文索引.md",
+    "系统架构设计师考点完整整理.md",
+    "论文写作专题.md",
+    "案例分析专题.md",
+    "00_考点汇总索引.md",
+    "11_未来信息技术.md",
+    "10_应用数学.md",
+    "09_标准化与知识产权.md",
+    "08_系统建模（UML）.md",
+    "07_软件工程.md",
+    "03_数据库系统.md",
+    "02_操作系统.md",
+    "01_计算机系统基础知识.md",
+    "未命名 2.base",
+    "未命名 1.base",
+    "未命名.base"
+  ]
+}
